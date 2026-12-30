@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How long are idempotency keys stored for duplicate payment protection?",
+    "expected_doc_id": "payments_api_guide",
+    "answerable": true
+  },
+  {
+    "question": "What happens when a merchant webhook endpoint times out or returns non-2xx?",
+    "expected_doc_id": "payments_api_guide",
+    "answerable": true
+  },
+  {
+    "question": "How many calendar days do merchants have to submit chargeback evidence?",
+    "expected_doc_id": "dispute_policy_overview",
+    "answerable": true
+  },
+  {
+    "question": "What triggers a rolling reserve hold and what percentage is held?",
+    "expected_doc_id": "dispute_policy_overview",
+    "answerable": true
+  },
+  {
+    "question": "How do merchants verify the webhook signature header against replay attacks?",
+    "expected_doc_id": "security_controls",
+    "answerable": true
+  },
+  {
+    "question": "How long are short-lived OAuth bearer access tokens valid before expiration?",
+    "expected_doc_id": "security_controls",
+    "answerable": true
+  },
+  {
+    "question": "What is the recipe for baking chocolate sourdough croissants at home?",
+    "expected_doc_id": null,
+    "answerable": false
+  },
+  {
+    "question": "Which football team won the 2018 championship match in extra time?",
+    "expected_doc_id": null,
+    "answerable": false
+  }
+]
